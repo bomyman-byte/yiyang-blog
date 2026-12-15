@@ -21,7 +21,7 @@ export const siteConfig: SiteConfig = {
 		position: "center", // Equivalent to object-position, only supports 'top', 'center', 'bottom'. 'center' by default
 		credit: {
 			enable: true, // Display the credit text of the banner image
-			text: "", // © 翊揚 / 其良
+			text: "翊揚 / 其良 攝影", // 
 			url: "", // (Optional) URL link to the original artwork or artist's page
 		},
 	},
